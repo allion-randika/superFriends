@@ -1,4 +1,39 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(curl -s -o /dev/null -w \"HTTP_STATUS:%{http_code}\\\\n\" http://localhost:8090/status)",
+      "WebFetch(domain:docs.expo.dev)",
+      "WebSearch",
+      "Bash(node -e \" *)",
+      "Bash(cygpath -w /tmp/qr-dataurl.txt)",
+      "Bash(node -e ' *)",
+      "Bash(curl -s http://localhost:8090/ -H \"Accept: application/expo+json,application/json\" -H \"Expo-Platform: android\")",
+      "WebFetch(domain:expo.dev)",
+      "WebFetch(domain:github.com)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8090 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty OwningProcess | ForEach-Object { Stop-Process -Id $_ -Force; \"Stopped PID $_\" })",
+      "Bash(curl -s http://localhost:8090/ -H \"Accept: application/expo+json,application/json\" -H \"Expo-Platform: android\" -w \"\\\\nHTTP_STATUS:%{http_code}\\\\n\")",
+      "Bash(curl -s -o /tmp/bundle54.js -w \"HTTP_STATUS:%{http_code}\\\\n\" \"http://localhost:8090/index.ts.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable\")",
+      "Bash(cp \"C:/Users/RandikaNonis/AppData/Local/Temp/logo-transparent.png\" /d/Super-friends-ragama/assets/logo.png)",
+      "Bash(npm uninstall *)",
+      "Read(//c/Users/RandikaNonis/AppData/Local/Temp/**)",
+      "Bash(cp \"C:/Users/RandikaNonis/AppData/Local/Temp/logo-small.png\" /d/Super-friends-ragama/assets/logo.png)",
+      "Bash(npx eas *)",
+      "Bash(tee /tmp/eas-build.log)",
+      "Bash(npx expo start --tunnel --port 8090 > /tmp/expo-tunnel.log 2>&1 & *)",
+      "Bash(curl -s https://api.stumpsapp.com/matches/id/nyip2211/scorecard -H 'apiKey: 4492dca4-8723-11f1-8bee-36a5a91fb86c' -H 'Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbHViaWQiOiJzcmk1NjciLCJpYXQiOjE3ODQ4NzIzNDZ9.T4A9a5PJlhyOG6rOA4IgeAF4pFYvQv2DyVx9vB4DI4M')",
+      "Bash(curl -s -o /tmp/bundle-notstarted.js -w \"HTTP_STATUS:%{http_code}\\\\n\" \"http://localhost:8090/index.ts.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable\")",
+      "Bash(grep -n \"#[0-9a-fA-F]\\\\{3,8\\\\}\" /d/Super-friends-ragama/src/screens/SplashScreen.tsx)",
+      "Bash(curl -s -o /tmp/bundle-theme.js -w \"HTTP_STATUS:%{http_code}\\\\n\" \"http://localhost:8090/index.ts.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable\")",
+      "Bash(curl -s \"https://storage.googleapis.com/eas-workflows-production/logs/686dc167-55ed-4eed-9b7f-dfa14ec3710f/a6ba6492-46ac-43ad-94c6-94f76f067e0e/2026-07-27T06%3A23%3A04Z-3998b6c6-31bc-4d61-aac7-0dceb3ec9e22.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260727%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260727T062506Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=942b75914f6c0a4cf5db2b10156a5058071e26393d919d964660da3f1e595df9d9580901cc99ef1ca6678f782fdc081fbcb2e2c4df91c9f943b167398e35db9b5cd74a92500383a111d629e864f768abffacdb6f616e76ca7408fb0a04f54fdc31f0c3a967b609ecdbf1a1f1501e6a603db388dcf19db354e8d9bed580a40b5a50c5943265891d25fa3053378166df77bfc99a7c1b42eb02beb0811b8dfe1d39c480b2a702ab90001430522d6c5cdfe9b0ee92c5a4c310ed0c86af241b83b4110b24a23cdc14336b22d579c272d03abdb5e0d86575b582ea3e661ea5b37e9646d76a3773cd5a652ddf5693090dd1f6878e4b56d9a382031281ecf28ca1ea7c59\" -o /tmp/eas-build-log.txt)",
+      "Bash(xxd)",
+      "Bash(gunzip -t eas-build-log.txt)",
+      "Bash(python3 -c \"import brotli\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  },
   "enabledPlugins": {
     "expo@claude-plugins-official": true
   }
